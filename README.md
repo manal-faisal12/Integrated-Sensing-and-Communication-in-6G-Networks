@@ -68,7 +68,7 @@ Benchmark over 1,000 test channels with $P_{max}$ = 10 W and α = 0.5. Every met
 
 | Method | Comm rate (bps/Hz) | Sensing SINR | Reward | % of optimal |
 |---|---|---|---|---|
-| **PPO (DRL)** | 2.82 | 1.07 | 1.466 | **95.6%** |
+| **PPO (DRL)** | 2.82 | 0.97 | 1.458 | **95.0%** |
 | Optimal (grid search) | 2.67 | 2.51 | 1.534 | 100.0% |
 | 50/50 fixed | 2.11 | 4.98 | 1.380 | 90.0% |
 | Greedy (by channel) | 2.11 | 6.63 | 1.388 | 90.5% |
